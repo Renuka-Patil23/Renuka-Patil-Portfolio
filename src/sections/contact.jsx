@@ -1,4 +1,5 @@
 
+import { useState } from 'react'
 import { motion } from 'motion/react'
 import {
     Mail,
@@ -11,6 +12,43 @@ import {
 import './contact.css'
 
 function Contact() {
+    const [isSending, setIsSending] = useState(false)
+    const [status, setStatus] = useState('')
+
+    const handleSubmit = async (e) => {
+        e.preventDefault()
+
+        const form = e.currentTarget
+        setIsSending(true)
+        setStatus('')
+
+        try {
+            const response = await fetch(
+                'https://formsubmit.co/ajax/05c2b822dcb51058197d47b967992a63',
+                {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: {
+                        Accept: 'application/json',
+                    },
+                }
+            )
+
+            const result = await response.json()
+
+            if (response.ok && result.success === 'true') {
+                setStatus('success')
+                form.reset()
+            } else {
+                setStatus('error')
+            }
+        } catch {
+            setStatus('error')
+        } finally {
+            setIsSending(false)
+        }
+    }
+
     return (
         <section className="contact-section" id="contact">
             <div className="contact-container">
@@ -104,8 +142,9 @@ function Contact() {
                     {/* RIGHT SIDE - CONTACT FORM */}
                     <motion.form
                         className="contact-form"
-                        action="https://formsubmit.co/05c2b822dcb51058197d47b967992a63"
+                        action="https://formsubmit.co/ajax/05c2b822dcb51058197d47b967992a63"
                         method="POST"
+                        onSubmit={handleSubmit}
                         initial={{ opacity: 0, x: 40 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: false }}
@@ -158,9 +197,22 @@ function Contact() {
                             required
                         />
 
-                        <button type="submit">
-                            Send Message <Send size={17} />
+                        <button type="submit" disabled={isSending}>
+                            {isSending ? 'Sending...' : 'Send Message'}
+                            <Send size={17} />
                         </button>
+
+                        {status === 'success' && (
+                            <p role="status" style={{ color: '#4ade80', marginTop: '12px' }}>
+                                Message sent successfully! Thank you for contacting me.
+                            </p>
+                        )}
+
+                        {status === 'error' && (
+                            <p role="alert" style={{ color: '#f87171', marginTop: '12px' }}>
+                                Something went wrong. Please try again.
+                            </p>
+                        )}
                     </motion.form>
 
                 </div>
