@@ -1,16 +1,64 @@
-# React + Vite
+# Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal portfolio website showcasing my skills, projects, technical experience, and development journey as an aspiring Full Stack Developer.
 
-Currently, two official plugins are available:
+## 🚀 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio is designed to present my technical skills, featured projects, and professional profile in a clean and interactive way.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React.js, JavaScript
+- **Styling:** Tailwind CSS, CSS3
+- **Animations:** Motion
+- **Build Tool:** Vite
+- **Version Control:** Git & GitHub
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Modern dark-themed UI with neon-inspired visual effects
+- Responsive design for different screen sizes
+- Interactive animations and transitions
+- About Me section
+- Skills and technologies showcase
+- Projects showcase
+- Education and journey section
+- Contact form integrated with FormSubmit
+
+## 💻 Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd YOUR_PROJECT_FOLDER
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 📬 Contact
+
+Feel free to connect with me for opportunities, collaborations, or discussions.
+
+- **GitHub:** https://github.com/Renuka-Patil23
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
