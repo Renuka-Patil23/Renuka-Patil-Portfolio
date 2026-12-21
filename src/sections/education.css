@@ -1,0 +1,407 @@
+.education-section {
+    position: relative;
+    padding: 110px 7%;
+    background:
+        radial-gradient(ellipse at 15% 50%, rgba(112, 57, 210, 0.10), transparent 40%),
+        #050505;
+    overflow: hidden;
+}
+
+.education-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.education-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.education-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #b89aff;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.education-heading h2 {
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 18px 0 12px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.education-heading h2 span {
+    background: linear-gradient(90deg, #a879ff, #43d9ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.education-heading p {
+    color: #92909e;
+    font-size: 15px;
+}
+
+/* MAIN SHOWCASE */
+
+.education-showcase {
+    position: relative;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    min-height: 440px;
+    border: 1px solid rgba(174, 137, 255, 0.2);
+    border-radius: 28px;
+    background: linear-gradient(125deg,
+            rgba(30, 19, 54, 0.92),
+            rgba(10, 15, 28, 0.96));
+    overflow: hidden;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.35);
+    transition: border-color 0.4s, transform 0.4s;
+}
+
+.education-showcase:hover {
+    border-color: rgba(91, 207, 255, 0.5);
+    transform: translateY(-5px);
+}
+
+/* LEFT VISUAL */
+
+.education-visual {
+    position: relative;
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: radial-gradient(circle at center,
+            rgba(137, 76, 255, 0.19),
+            transparent 65%);
+}
+
+.education-glow {
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    background: #873cff;
+    filter: blur(100px);
+    opacity: 0.3;
+}
+
+.education-cap {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 220px;
+    height: 220px;
+    color: #c4a4ff;
+    border-radius: 50%;
+    background: linear-gradient(145deg,
+            rgba(164, 113, 255, 0.2),
+            rgba(45, 30, 83, 0.3));
+    border: 1px solid rgba(190, 155, 255, 0.35);
+    box-shadow:
+        0 0 50px rgba(144, 80, 255, 0.2),
+        inset 0 0 35px rgba(255, 255, 255, 0.05);
+}
+
+.education-orbit {
+    position: absolute;
+    border: 1px solid rgba(148, 112, 255, 0.3);
+    border-radius: 50%;
+    transform: rotate(-25deg);
+}
+
+.orbit-one {
+    width: 310px;
+    height: 150px;
+}
+
+.orbit-two {
+    width: 370px;
+    height: 190px;
+    transform: rotate(35deg);
+    border-color: rgba(65, 213, 255, 0.2);
+}
+
+.floating-icon {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    border-radius: 16px;
+    color: #70e3ff;
+    background: rgba(35, 40, 76, 0.85);
+    border: 1px solid rgba(91, 207, 255, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: educationFloat 4s ease-in-out infinite;
+}
+
+.floating-book {
+    top: 24%;
+    right: 12%;
+}
+
+.floating-sparkle {
+    bottom: 25%;
+    left: 12%;
+    color: #c4a4ff;
+    animation-delay: 1s;
+}
+
+.visual-caption {
+    position: absolute;
+    bottom: 35px;
+    display: flex;
+    gap: 10px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #aaa0c5;
+}
+
+@keyframes educationFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* RIGHT DETAILS */
+
+.education-details {
+    position: relative;
+    z-index: 1;
+    padding: 55px 55px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.education-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    padding: 9px 14px;
+    border: 1px solid rgba(112, 240, 175, 0.25);
+    border-radius: 30px;
+    color: #82eeb5;
+    background: rgba(66, 204, 133, 0.08);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #69efa6;
+    box-shadow: 0 0 10px #69efa6;
+}
+
+.education-number {
+    margin-top: 30px;
+    color: #7f78a0;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.education-details h3 {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 15px 0 20px;
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.2;
+    color: #fff;
+}
+
+.education-details h3 span {
+    background: linear-gradient(90deg, #b38aff, #59dfff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.education-college {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #c2b5e2;
+    font-size: 14px;
+}
+
+.education-college svg {
+    color: #8fbcff;
+    flex-shrink: 0;
+}
+
+.education-description {
+    max-width: 430px;
+    margin: 22px 0;
+    color: #9693a5;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.education-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg,
+            rgba(169, 124, 255, 0.5),
+            transparent);
+    margin: 8px 0 25px;
+}
+
+.education-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.education-year {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: #a98aff;
+}
+
+.education-year div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.education-year small {
+    font-size: 9px;
+    color: #858095;
+    letter-spacing: 1.5px;
+}
+
+.education-year strong {
+    font-size: 25px;
+    color: #fff;
+}
+
+.education-degree-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 15px;
+    color: #8ce6ff;
+    background: rgba(65, 213, 255, 0.08);
+    border: 1px solid rgba(65, 213, 255, 0.2);
+}
+
+.education-watermark {
+    position: absolute;
+    right: -5px;
+    bottom: -25px;
+    font-size: 100px;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.025);
+    pointer-events: none;
+}
+
+/* FOOTER */
+
+.education-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+    color: #777187;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.education-footer svg {
+    color: #a98aff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .education-showcase {
+        grid-template-columns: 1fr;
+    }
+
+    .education-visual {
+        min-height: 330px;
+    }
+
+    .education-details {
+        padding: 35px;
+    }
+}
+
+@media (max-width: 500px) {
+    .education-section {
+        padding: 80px 5%;
+    }
+
+    .education-heading {
+        margin-bottom: 40px;
+    }
+
+    .education-visual {
+        min-height: 280px;
+    }
+
+    .education-cap {
+        width: 170px;
+        height: 170px;
+    }
+
+    .education-cap svg {
+        width: 95px;
+        height: 95px;
+    }
+
+    .orbit-one {
+        width: 250px;
+        height: 120px;
+    }
+
+    .orbit-two {
+        width: 290px;
+        height: 150px;
+    }
+
+    .education-details {
+        padding: 28px 23px;
+    }
+
+    .education-details h3 {
+        font-size: 27px;
+    }
+
+    .education-watermark {
+        font-size: 70px;
+    }
+
+    .education-footer {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+}
