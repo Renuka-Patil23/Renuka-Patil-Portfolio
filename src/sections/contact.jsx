@@ -8,7 +8,7 @@ import {
     Sparkles,
     UserRound,
 } from 'lucide-react'
-import './Contact.css'
+import './contact.css'
 
 function Contact() {
     return (

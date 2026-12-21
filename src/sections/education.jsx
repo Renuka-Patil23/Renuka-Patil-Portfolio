@@ -8,7 +8,7 @@ import {
     BookOpen,
     ArrowUpRight,
 } from 'lucide-react'
-import './Education.css'
+import './education.css'
 
 function Education() {
     return (
